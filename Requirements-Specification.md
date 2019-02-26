@@ -91,12 +91,23 @@ BPMA was developed for everyone who is interested in tracking their own blood pr
 
 ### 2.2 Product Functions
 
-Mobile App:
-* Create user profile
+Patient on Mobile App:
+* Register: Allows new users to register
+* Login: Allows  
+
+Doctor on Web App:
+
+Admin on Web App:
+
+Create user profile
 * Login into user profile using login credentials
 * Record Systolic and Diastolic Blood Pressure
 * View previously recorded blood pressure data
-* 
+
+Web App for Doctor:
+* Access blood pressure data for patients assigned to their account
+* Display blood pressure data in graphical form
+* Retrieve contact information for a specific patient
 
 Summarize the major functions the product must perform or must let the user perform. Details will be provided in Section 3, so only a high level summary (such as a bullet list) is needed here. Organize the functions to make them understandable to any reader of the SRS. A picture of the major groups of related requirements and how they relate, such as a top level data flow diagram or object class diagram, is often effective.
 
