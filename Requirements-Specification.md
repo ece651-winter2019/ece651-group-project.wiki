@@ -80,7 +80,7 @@ http://home.agh.edu.pl/~jsw/io/IEEE830.pdf
 
 IEEE Software Requirements Specifications Example:
 
-https://gephi.org/users/gephi_srs_document.pdf
+http://www.cse.chalmers.se/~feldt/courses/reqeng/examples/srs_example_2010_group2.pdf
 
 ## 2. Overall Description
 
@@ -92,15 +92,34 @@ BPMA was developed for everyone who is interested in tracking their own blood pr
 ### 2.2 Product Functions
 
 Patient on Mobile App:
-* Register: Allows new users to register
-* Login: Allows  
+
+When opening the app, a form will appear for the patient to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
+* First name
+* Last name
+* Date of Birth
+* Gender
+* Height
+* Contact Email
+* Phone Number
+* Home address consisting of street, city, state/province, country and postal code
+
+The patient would then be able to navigate to another page to record their current health status metrics such as:
+* Weight
+* Heart Rate
+* Systolic Blood Pressure
+* Diastolic Blood Pressure
+
+On this page, once all data has been filled out correctly, a "Save" button will record this data to their personal profile database. A "Success" message will appear with all information was inputted correctly and saved to the database.
 
 Doctor on Web App:
 
+
 Admin on Web App:
 
-Create user profile
-* Login into user profile using login credentials
+* Create patient profile: Create new patient user profile
+* Delete patient profile: Delete a specific patient profile
+* Create doctor profile: Create new doctor profile
+* Delete doctor profile: Delete a specific doctor profile
 * Record Systolic and Diastolic Blood Pressure
 * View previously recorded blood pressure data
 
