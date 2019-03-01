@@ -172,6 +172,17 @@ For the purpose of this software solution, it is assumed that the computers used
 ## 3. External Interface Requirements
 
 ### 3.1 User Interfaces
+
+For the purpose of the first version of the product, the first page of the mobile app will include also include blank forms where the systolic and diastolic blood pressure measurements would be recorded. If the username and password is entered correctly, the data in the systolic and diastolic data entered in the blank forms will be recorded to the database related to the respective user. The figure below shows a representation of the first page of mobile app for the first version can be seen below.
+
+PICTURE...
+
+Data representation on mobile app...
+
+
+
+
+
 Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.
 
 ### 3.2 Hardware Interfaces
