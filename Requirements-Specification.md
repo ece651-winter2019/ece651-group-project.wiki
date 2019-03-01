@@ -93,7 +93,7 @@ BPMA was developed for everyone who is interested in tracking their own blood pr
 
 Patient on Mobile App:
 
-When opening the app, a form will appear for the patient to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
+When opening the mobile app, a form will appear for the patient to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
 * First name
 * Last name
 * Date of Birth
@@ -113,25 +113,36 @@ On this page, once all data has been filled out correctly, a "Save" button will 
 
 Doctor on Web App:
 
+When navigating to the web app, a form will appear for the doctor to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
+* First Name
+* Last Name
+* Contact Email
+* Phone Number
+* Home address consisting of street, city, state/province, country and postal code
+
+The doctor would then be able to navigate to access the personal information of a specific patient assigned to them. The doctor would not be able to access patient information that is not assigned to them. With the appropriate access, the doctor would also be able to access the patient's recorded health metrics (systolic pressure, diastolic pressure, heart rate and weight). The data could be presented in a graphical format or as simple text. 
+
+The doctor would not be able to alter any of the patient's data.
 
 Admin on Web App:
 
-* Create patient profile: Create new patient user profile
-* Delete patient profile: Delete a specific patient profile
-* Create doctor profile: Create new doctor profile
-* Delete doctor profile: Delete a specific doctor profile
-* Record Systolic and Diastolic Blood Pressure
-* View previously recorded blood pressure data
-
-Web App for Doctor:
-* Access blood pressure data for patients assigned to their account
-* Display blood pressure data in graphical form
-* Retrieve contact information for a specific patient
-
-Summarize the major functions the product must perform or must let the user perform. Details will be provided in Section 3, so only a high level summary (such as a bullet list) is needed here. Organize the functions to make them understandable to any reader of the SRS. A picture of the major groups of related requirements and how they relate, such as a top level data flow diagram or object class diagram, is often effective.
+When navigating to the web app, a form will appear for the administrator to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing a general dashboard consisting of the following functions:
+* New profile: Create a new user profile and assign the appropriate access. This profile creation would cover both patient and doctor users.
+* Add/remove patient-doctor relationship: Assign/Remove a patient to/from a doctor's profile
+* Remove profile: Delete a user profile
+* Modify user access: Modify the access for a specific profile
+* Modify user data: Modify profile and recorded information for a specific profile
+* View data: View a specific profile's personal information and recorded health metrics
 
 ### 2.3 User Classes and Characteristics
-Identify the various user classes that you anticipate will use this product. User classes may be differentiated based on frequency of use, subset of product functions used, technical expertise, security or privilege levels, educational level, or experience. Describe the pertinent characteristics of each user class. Certain requirements may pertain only to certain user classes. Distinguish the most important user classes for this product from those who are less important to satisfy.
+
+There are three types of users that are intended to interact with the system: patient users of the mobile application, doctor users for the web application and administrators for the web application. Each of the three types of users have a different use characteristic of the system and therefore will have separate requirements.
+
+The patient mobile app users are intended to only access their personal data, health metric data and record new data for their health metrics.
+
+The doctor web app users are intended to have access to their own personal information, their assigned patients' personal information and recorded health metrics. Doctors cannot access patient information that has not been assigned to their profile.
+
+The admin web app users are intended to be given control of all profiles in the system, being capable of creating new profiles, assigning appropriate access to each profile, deleting old profiles, deleting specific data if necessary and assigning patient profiles to doctor profiles.
 
 ### 2.4 Operating Environment
 Describe the environment in which the software will operate, including the hardware platform, operating system and versions, and any other software components or applications with which it must peacefully coexist.
