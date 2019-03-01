@@ -23,8 +23,7 @@ Table of Contents
     * 2.3 [User Classes and Characteristics](#23-user-classes-and-characteristics)
     * 2.4 [Operating Environment](#24-operating-environment)
     * 2.5 [Design and Implementation Constraints](#25-design-and-implementation-constraints)
-    * 2.6 [User Documentation](#26-user-documentation)
-    * 2.7 [Assumptions and Dependencies](#27-assumptions-and-dependencies)
+    * 2.6 [Assumptions and Dependencies](#26-assumptions-and-dependencies)
   * [External Interface Requirements](#external-interface-requirements)
     * 3.1 [User Interfaces](#31-user-interfaces)
     * 3.2 [Hardware Interfaces](#32-hardware-interfaces)
@@ -76,7 +75,7 @@ https://github.com/ece651-winter2019/ece651-group-project
 
 IEEE Software Requirements Specifications Template:
 
-http://home.agh.edu.pl/~jsw/io/IEEE830.pdf
+https://web.cs.dal.ca/~hawkey/3130/srs_template-ieee.doc
 
 IEEE Software Requirements Specifications Example:
 
@@ -145,16 +144,30 @@ The doctor web app users are intended to have access to their own personal infor
 The admin web app users are intended to be given control of all profiles in the system, being capable of creating new profiles, assigning appropriate access to each profile, deleting old profiles, deleting specific data if necessary and assigning patient profiles to doctor profiles.
 
 ### 2.4 Operating Environment
-Describe the environment in which the software will operate, including the hardware platform, operating system and versions, and any other software components or applications with which it must peacefully coexist.
+
+The front end mobile app will be intended to operate in Android Operating System. It shall be made compatible will all currently supported versions of the Android Operating System.
+
+The front end web application will be designed to operate in the following web browsers: Firefox, Google Chrome, Microsoft Edge and Safari.
+
+The backend for both the mobile app and web app will be created to be compatible with Linux OS, Ubuntu 18.04.1 LTS.
 
 ### 2.5 Design and Implementation Constraints
-Describe any items or issues that will limit the options available to the developers. These might include: corporate or regulatory policies; hardware limitations (timing requirements, memory requirements); interfaces to other applications; specific technologies, tools, and databases to be used; parallel operations; language requirements; communications protocols; security considerations; design conventions or programming standards (for example, if the customer’s organization will be responsible for maintaining the delivered software).
 
-### 2.6 User Documentation
-List the user documentation components (such as user manuals, on-line help, and tutorials) that will be delivered along with the software. Identify any known user documentation delivery formats or standards.
+The mobile phone and computer using the mobile app and web application, respectively, must have an internet connection when in use.
 
-### 2.7 Assumptions and Dependencies
-List any assumed factors (as opposed to known facts) that could affect the requirements stated in the SRS. These could include third-party or commercial components that you plan to use, issues around the development or operating environment, or constraints. The project could be affected if these assumptions are incorrect, are not shared, or change. Also identify any dependencies the project has on external factors, such as software components that you intend to reuse from another project, unless they are already documented elsewhere (for example, in the vision and scope document or the project plan).
+Both the web application and mobile application will be constrained by the capacity of the database. Since the database is shared between the two apps, it may be forced to queue incoming requests and therefore increase time delay until appropriate data is fetched for the requested user.
+
+The web app and mobile app must implement at the very least the minimum acceptable software security standards for the health industry (ie. ISO 27001 or HIPAA)
+
+All modules using the same programming language shall follow the same coding style guide.
+
+All documentation shall be written in the English language.
+
+### 2.6 Assumptions and Dependencies
+
+For the purpose of this software solution, it is assumed that the cell phones using the mobile app will have enough hardware resources available for the mobile application to work as expected.
+
+For the purpose of this software solution, it is assumed that the computers used for the web app will have enough hardware resources available for the web application to work as expected.
 
 ## 3. External Interface Requirements
 
