@@ -6,8 +6,6 @@ The goal of this project is to build a cloud-based personal health management sy
 
 Server-side application is deployed on a service-based cloud server. The frontend is a smartphone app. In the first phase, an Android phone is considered as a client device, it is possible to expand to an iPhone app in the next phase. Also, the initial version of the system will only capture blood pressure and heart rate information. Once this data is succesfully captured and processed, the system capabilities could expand to add more information such as gym workout information, etc.
 
-### Advantages of telemedicine
-
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/updating_mission_stat_images/Softdev-lifecycle/Planning/Images/telemedicine_3.jpg" width="600">
 
 On the server side, all data received from the mobile app will be stored into a database indexed by the user’s name, date of birth or other. The server shall be able to run a data analysis process to show, analyze and detect risks based on user data trends. Server application shall also be able to show a visual representation of user data via graphs or other on a webpage. This webpage interface would enable doctors to monitor or review patient’s health status, evaluate and make decisions based on that health information.
