@@ -173,11 +173,22 @@ For the purpose of this software solution, it is assumed that the computers used
 
 ### 3.1 User Interfaces
 
-For the purpose of the first version of the product, the first page of the mobile app will include also include blank forms where the systolic and diastolic blood pressure measurements would be recorded. If the username and password is entered correctly, the data in the systolic and diastolic data entered in the blank forms will be recorded to the database related to the respective user. The figure below shows a representation of the first page of mobile app for the first version can be seen below.
+For the purpose of the first version of the product, the first page of the mobile app will include blank forms for login using username and password as well as the systolic and diastolic blood pressure measurements to be recorded. If the username and password is entered correctly, the systolic and diastolic data entered in the blank forms will be recorded to the database related to the respective user. The figure below shows a representation of the first page of mobile app for the first version can be seen below.
 
-PICTURE...
+PICTURE 1...
 
-Data representation on mobile app...
+For the second iteration of the mobile app, will initially login using their username and password. Once successfully authenticated, the user will be automatically brought to the user profile's personal information. The user will have a menu option at this point to retrieve their previously recorded health metrics. Once retrieved, the user will have the option of choosing if the data will be in text form or graph form. The three figures below show illustrations of the three pages previously mentioned.
+
+PICTURE 1...
+PICTURE 2...
+PICTURE 3...
+
+The web application would have a login page requesting the user to login either as a doctor or an administrator as seen in the figure below.
+
+PICTURE 1...
+
+A doctor would be able to login into their user profile by choosing the appropriate sign in option and inputting their assigned username and password. Once authenticated, the web application would bring the user to their own personal profile. From this profile, the doctor would be able to access the personal information for any patient profile assigned to them. To access this information, the doctor would need a navigation menu that would enable them to search for 
+
 
 
 
