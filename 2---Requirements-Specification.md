@@ -222,23 +222,25 @@ Initially, the MobiHealth system is decomposed into multiple features which in t
 Feature | Business importance | Ease of realization | Priority
 --| -- | -- | --
 (1) A system admin manages user profiles in the system | **10** | 7 | **High**
-(2) Doctors access tabular health information of assigned patients | **10** | 8 | **High**
+(2) Doctors access tabular health information of assigned patients | **10** | 6 | **High**
 (3) Patients submit their heart rate and blood pressure into a mobile app | **10** | 6 | **High**
-(4) Doctors see a figure of health variables over time | 7 | 5 | Medium
-(5) Patients see a figure of their health variables over time | 6 | 5 |Medium
+(4) Doctors see a figure of health variables over time | 7 | 8 | Medium
+(5) Patients see a figure of their health variables over time | 6 | 8 |Medium
 (6) Patients can input a picture instead of digitizing their health variables | 2 | 1 | Low
+
+Only the features with high priority will be considered in detail at this stage.
 
 ### 4.1 System Feature 1: An administrator manages users profiles in the system
 
 #### 4.1.1   Description and Priority
 
-Feature 1 is of high priority for the business. Before any other user accesses or uses the system, an administrator should be able to create profiles for the initial set of users, which includes both doctors and patients. The profile information related to the system administrator, the doctors, and the patients should be preserved in a long term storage system. This feature has a significant risk because if it is not implemented the entire system will not be viable and will therefore be cancelled.
+Feature 1 is of high priority for the business. Before any other user accesses or uses the system, an administrator should be able to create profiles for the initial set of users, which includes both doctors and patients. The profile information related to the system administrator, the doctors, and the patients should be preserved in a long term storage system. This feature has a significant risk because if it is not implemented the entire system will not be viable and will, therefore, be cancelled.
 
 #### 4.1.2   Stimulus/Response Sequences
 
-* System admin visits an IP address to access the system in a web browser
+* System admin visits a website to access the system in a web browser
 * System admin logs into the system by entering his/her credentials
-* System admin is presented with three different options: create, edit, or delete a user profile
+* System admin sees an interface with three different options: create, edit, or delete a user profile
 * System admin creates doctors or patients user profiles and assign credentials
 * System admin edits doctors or patients user profiles, including credentials
 * System admin deletes doctors or patients user profiles, including credentials
@@ -255,8 +257,29 @@ Req-ID | Functional requirement
 1.6 | The system will offer the admin an interface to edit a patient profile
 1.7 | The system will offer the admin an interface to delete any profile
 
+### 4.2 System Feature 2: Doctors access tabular health information of assigned patients
 
-### 4.2 System Feature 2 (and so on)
+#### 4.2.1   Description and Priority
+
+Feature 2 is of high priority for the business. A doctor should be able to log in onto the system by using his/her credentials and then look at the health information of the patients under his/her supervision. Once the doctor log into the system he/she can select a particular patient and see a tabular report that includes blood pressure and heart rate. This feature has a significant risk because if it is not implemented the entire system will not be viable and will, therefore, be cancelled.
+
+#### 4.2.2   Stimulus/Response Sequences
+
+* Doctor visits a website to access the system in a web browser
+* Doctor logs into the system by entering his/her credentials
+* Doctor sees a list of the patients under his/her supervision
+* Doctor selects a patient from the list
+* Doctor sees a tabular report that includes blood pressure and heart rate
+
+#### 4.2.3   Functional Requirements
+
+Req-ID | Functional requirement
+--|--
+2.1 | A web application will allow the doctors to log in using credentials
+2.2 | The doctors can see a list of the patients he/she is supervising
+2.3 | The doctors can select one patient at a time and request his/her information
+2.4 | The system will show a tabular report that includes blood pressure and heart rate
+
 
 ## 5. Other Nonfunctional Requirements
 
