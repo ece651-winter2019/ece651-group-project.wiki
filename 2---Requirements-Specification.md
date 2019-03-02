@@ -280,6 +280,28 @@ Req-ID | Functional requirement
 2.3 | The doctors can select one patient at a time and request his/her information
 2.4 | The system will show a tabular report that includes blood pressure and heart rate
 
+### 4.3 System Feature 3: Patients submit their heart rate and blood pressure into a mobile app
+
+#### 4.3.1   Description and Priority
+
+Feature 3 is of high priority for the business. A patient should be able to log in into a mobile app by using his/her credentials. Then the patient fills a form to submit his/her current measurements of blood pressure and heart rate. This feature has a significant risk because if it is not implemented the entire system will not be viable and will, therefore, be cancelled.
+
+#### 4.3.2   Stimulus/Response Sequences
+
+* Patient installs the mobile app
+* Patient logs into the app by entering his/her credentials
+* Patient fills a form that includes two fields: blood pressure and heart rate
+* Patient submits the information by pressing a button
+
+#### 4.3.3   Functional Requirements
+
+Req-ID | Functional requirement
+--|--
+3.1 | A mobile app will allow the patient to log in using credentials
+3.2 | The patient can fill a form that includes two fields: blood pressure and heart rate
+3.3 | A button should be available for the patient to submit the information
+
+To build the minimum viable product, the system should implement features number one, two, and three. These three features have a total of 14 functional requirements.
 
 ## 5. Other Nonfunctional Requirements
 
