@@ -86,7 +86,7 @@ http://www.cse.chalmers.se/~feldt/courses/reqeng/examples/srs_example_2010_group
 ### 2.1 Product Perspective
 
 HealthApp was developed for everyone who is interested in tracking their own blood pressure or family doctors interested in gaining a greater insight into the blood pressure behaviour of their respective patients. This is a stand-alone product that is not meant to be combined with other software tools providing similar capabilities. A simple diagram of the overall system can be seen below.
-![](https://github.com/ece651-winter2019/ece651-group-project/blob/Update-overall_system-Diagram/Softdev-lifecycle/Planning/Images/overall_system.png)
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Planning/Images/overall_system.png)
 
 ### 2.2 Product Functions
 
