@@ -1,5 +1,5 @@
 # Software Requirements Specification
-## For  Blood Pressure Monitoring App
+## For  HealthApp
 Version 1.0 approved
 
 Prepared by G. Richard, A. Kulas, J. Carillo, T. Liu, S. Akuma, A. Ahmed
@@ -55,7 +55,7 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1 Purpose 
-The purpose of this document is to present a detailed description of the Blood Pressure Monitoring App (BPMA) developed as part of ECE651 course project at University of Waterloo. It will illustrate the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.
+The purpose of this document is to present a detailed description of the HealthApp developed as part of ECE651 course project at University of Waterloo. It will illustrate the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.
 
 ### 1.2 Document Conventions
 This document was created based on the IEEE template for System Requirement Specification Documents.
@@ -65,11 +65,11 @@ This document was created based on the IEEE template for System Requirement Spec
 * Doctors interested in using this app as a tool to better understand their patient's blood pressure fluctuation 
 
 ### 1.4 Product Scope
-BPMA is a tool that people can use to track their blood pressure over time as well as providing this information to their family doctor to be used as a tool to provide further insight into the health metrics of their patient. Users can create their own user profiles to be used as the basis for tracking blood pressure data. Patients and their respective doctors can view the blood pressure data via visual illustrations as well as hard values.
+HealthApp is a tool that people can use to track their blood pressure over time as well as providing this information to their family doctor to be used as a tool to provide further insight into the health metrics of their patient. Users can create their own user profiles to be used as the basis for tracking blood pressure data. Patients and their respective doctors can view the blood pressure data via visual illustrations as well as hard values.
 
 ### 1.5 References
 
-BPMA GitHub page:
+HealthApp GitHub page:
 
 https://github.com/ece651-winter2019/ece651-group-project
 
@@ -85,7 +85,7 @@ http://www.cse.chalmers.se/~feldt/courses/reqeng/examples/srs_example_2010_group
 
 ### 2.1 Product Perspective
 
-BPMA was developed for everyone who is interested in tracking their own blood pressure or family doctors interested in gaining a greater insight into the blood pressure behaviour of their respective patients. This is a stand-alone product that is not meant to be combined with other software tools providing similar capabilities. A simple diagram of the overall system can be seen below.
+HealthApp was developed for everyone who is interested in tracking their own blood pressure or family doctors interested in gaining a greater insight into the blood pressure behaviour of their respective patients. This is a stand-alone product that is not meant to be combined with other software tools providing similar capabilities. A simple diagram of the overall system can be seen below.
 ![](https://github.com/ece651-winter2019/ece651-group-project/blob/Update-overall_system-Diagram/Softdev-lifecycle/Planning/Images/overall_system.png)
 
 ### 2.2 Product Functions
@@ -187,23 +187,33 @@ The web application would have a login page requesting the user to login either 
 
 PICTURE 1...
 
-A doctor would be able to login into their user profile by choosing the appropriate sign in option and inputting their assigned username and password. Once authenticated, the web application would bring the user to their own personal profile. From this profile, the doctor would be able to access the personal information for any patient profile assigned to them. To access this information, the doctor would need a navigation menu that would enable them to search for 
+A doctor would be able to login into their user profile by choosing the appropriate sign in option (login as doctor) and inputting their assigned username and password. Once authenticated, the web application would bring the user to their own personal profile. From this profile, the doctor would be able to access the personal information for any patient profile assigned to them. To access this information, the doctor can navigate to a menu that would contain all assigned patients where a click on the patient's name would navigate the user to the patient's personal profile information. On this page, the user would then be able to navigate to the patient's recorded health metrics. When viewing the health metrics, the user would have the option of either viewing the patient data as a simple data table or as a graphical illustration over time. The figures below show the various pages mentioned above.
 
+PICTURE 1...
+PICTURE 2...
+PICTURE 3...
+PICTURE 4...
 
+An administrator would be able to login into their user profile by choosing the appropriate sign in option (login as admin) and inputting their assigned username and password. Once authenticated, the web application would bring the user to a dashboard consisting of various functions mentioned in section 2.2. The figure below shows an example of the page that appears when the administrator has successfully logged in.
 
-
-
-
-Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.
+FIGURE 1...
 
 ### 3.2 Hardware Interfaces
-Describe the logical and physical characteristics of each interface between the software product and the hardware components of the system. This may include the supported device types, the nature of the data and control interactions between the software and the hardware, and communication protocols to be used.
+
+Since neither the mobile application or the web application have any designated hardware, there are no direct hardware interfaces necessary to mention.
 
 ### 3.3 Software Interfaces
-Describe the connections between this product and other specific software components (name and version), including databases, operating systems, tools, libraries, and integrated commercial components. Identify the data items or messages coming into the system and going out and describe the purpose of each. Describe the services needed and the nature of communications. Refer to documents that describe detailed application programming interface protocols. Identify data that will be shared across software components. If the data sharing mechanism must be implemented in a specific way (for example, use of a global data area in a multitasking operating system), specify this as an implementation constraint.
+
+HealthApp requires an Android operating system with long term support to be working on the mobile app in order for the mobile app to run properly. The web application will need the latest version of Microsoft Edge, Safari, Google Chrome or Firefox to run as expected.
+
+The back end of both applications are built using Django Web Framework on a Linux - Ubuntu 18.04.1 LTS operating system. The database used is MySQL, the cloud hosting service used is Heroku. 
+
+The web application is built using Django and the mobile application is built using Android Studio.
+
 
 ### 3.4 Communications Interfaces
-Describe the requirements associated with any communications functions required by this product, including e-mail, web browser, network server communications protocols, electronic forms, and so on. Define any pertinent message formatting. Identify any communication standards that will be used, such as FTP or HTTP. Specify any communication security or encryption issues, data transfer rates, and synchronization mechanisms.
+
+HealthApp requires an internet connection to install latest updates to mobile app or web app. The communication between the major modules (ie. database, back end logic, api processor, mobile app and web app) will be achieved via REST APIs using JSON file formats.
 
 ## 4. System Features
 This template illustrates organizing the functional requirements for the product by system features, the major services provided by the product. You may prefer to organize this section by use case, mode of operation, user class, object class, functional hierarchy, or combinations of these, whatever makes the most logical sense for your product.
