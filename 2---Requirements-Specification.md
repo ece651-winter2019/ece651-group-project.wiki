@@ -216,7 +216,17 @@ The web application is built using Django and the mobile application is built us
 HealthApp requires an internet connection to install latest updates to mobile app or web app. The communication between the major modules (ie. database, back end logic, api processor, mobile app and web app) will be achieved via REST APIs using JSON file formats.
 
 ## 4. System Features
-This template illustrates organizing the functional requirements for the product by system features, the major services provided by the product. You may prefer to organize this section by use case, mode of operation, user class, object class, functional hierarchy, or combinations of these, whatever makes the most logical sense for your product.
+
+Initially, the MobiHealth system is decomposed into multiple features which in turn are further decomposed into functional requirements. Every feature is graded according to two criteria: business importance and ease of realization. Where one (1) means low and five (5) means high. The minimum viable product for this system will include any features with a business importance equals to five. Additional features with lower business importance will be considered for future releases of the system depending on the user input and available resources.
+
+Feature | Business importance | Ease of realization
+--| -- | --
+(1) An administrator can create users in the system | 5 | 4 
+(2) Doctors access tabular health information of assigned patients | 5 | 3
+(3) Patients submit their hearth rate and blood pressure into a mobile app | 5 | 3
+(4) Doctors see a graphical representation of health variables over time | 4 | 2
+(5) Patients see a graphical representation of their health variables over time | 3 | 2
+(6) Patients can input a picture instead of digitizing their health variables | 2 | 1
 
 ### 4.1 System Feature 1
 Don’t really say “System Feature 1.” State the feature name in just a few words.
