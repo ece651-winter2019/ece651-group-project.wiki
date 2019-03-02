@@ -175,13 +175,16 @@ For the purpose of this software solution, it is assumed that the computers used
 
 For the purpose of the first version of the product, the first page of the mobile app will include blank forms for login using username and password as well as the systolic and diastolic blood pressure measurements to be recorded. If the username and password is entered correctly, the systolic and diastolic data entered in the blank forms will be recorded to the database related to the respective user. The figure below shows a representation of the first page of mobile app for the first version can be seen below.
 
-PICTURE 1...
+Figure 1...
 
-For the second iteration of the mobile app, will initially login using their username and password. Once successfully authenticated, the user will be automatically brought to the user profile's personal information. The user will have a menu option at this point to retrieve their previously recorded health metrics. Once retrieved, the user will have the option of choosing if the data will be in text form or graph form. The three figures below show illustrations of the three pages previously mentioned.
+For the second iteration of the mobile app, will initially login using their username and password (Figure 2). Once successfully authenticated, the user will be automatically brought to the user profile's personal information (Figure 3). The user will have a menu option at this point to retrieve their previously recorded health metrics or to record a new reading.
+Taking a new reading: 
+When clicking the "New Reading" button, the user will be taken to a new page where they will be able to record their weight, heart rate, systolic and diastolic blood pressure. (Figure 4) Once the submit button is pressed, if appropriate data was entered, the current time stamp will be added to the data that was recorded.
+Viewing previous readings:
+When clicking the "View Previous Readings" button, the user will be brought to a new page where they will be prompted to enter the time interval of the data that they are looking to retrieve. Once retrieved, the user will have the option of choosing if the data will be in text form or graph form. (Figure 5 and Figure 6)
 
-PICTURE 1...
-PICTURE 2...
-PICTURE 3...
+Figure 2: Initial app page 
+Figure 3:
 
 The web application would have a login page requesting the user to login either as a doctor or an administrator as seen in the figure below.
 
