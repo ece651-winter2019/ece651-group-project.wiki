@@ -217,30 +217,44 @@ HealthApp requires an internet connection to install latest updates to mobile ap
 
 ## 4. System Features
 
-Initially, the MobiHealth system is decomposed into multiple features which in turn are further decomposed into functional requirements. Every feature is graded according to two criteria: business importance and ease of realization. Where one (1) means low and five (5) means high. The minimum viable product for this system will include any features with a business importance equals to five. Additional features with lower business importance will be considered for future releases of the system depending on the user input and available resources.
+Initially, the MobiHealth system is decomposed into multiple features which in turn are further decomposed into functional requirements. Every feature is graded according to two criteria: business importance and ease of realization. Where one (1) means low and ten (10) means high. **The minimum viable product (MVP) for this system will include any features with business importance equals ten** (10). Additional features with lower business importance will be considered for future releases of the system depending on the user input and available resources.
 
-Feature | Business importance | Ease of realization
---| -- | --
-(1) An administrator can create users in the system | 5 | 4 
-(2) Doctors access tabular health information of assigned patients | 5 | 3
-(3) Patients submit their hearth rate and blood pressure into a mobile app | 5 | 3
-(4) Doctors see a graphical representation of health variables over time | 4 | 2
-(5) Patients see a graphical representation of their health variables over time | 3 | 2
-(6) Patients can input a picture instead of digitizing their health variables | 2 | 1
+Feature | Business importance | Ease of realization | Priority
+--| -- | -- | --
+(1) A system admin manages user profiles in the system | **10** | 7 | **High**
+(2) Doctors access tabular health information of assigned patients | **10** | 8 | **High**
+(3) Patients submit their heart rate and blood pressure into a mobile app | **10** | 6 | **High**
+(4) Doctors see a figure of health variables over time | 7 | 5 | Medium
+(5) Patients see a figure of their health variables over time | 6 | 5 |Medium
+(6) Patients can input a picture instead of digitizing their health variables | 2 | 1 | Low
 
-### 4.1 System Feature 1
-Don’t really say “System Feature 1.” State the feature name in just a few words.
+### 4.1 System Feature 1: An administrator manages users profiles in the system
 
 #### 4.1.1   Description and Priority
- Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).
+
+Feature 1 is of high priority for the business. Before any other user accesses or uses the system, an administrator should be able to create profiles for the initial set of users, which includes both doctors and patients. The profile information related to the system administrator, the doctors, and the patients should be preserved in a long term storage system. This feature has a significant risk because if it is not implemented the entire system will not be viable and will therefore be cancelled.
 
 #### 4.1.2   Stimulus/Response Sequences
- List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.
+
+* System admin visits an IP address to access the system in a web browser
+* System admin logs into the system by entering his/her credentials
+* System admin is presented with three different options: create, edit, or delete a user profile
+* System admin creates doctors or patients user profiles and assign credentials
+* System admin edits doctors or patients user profiles, including credentials
+* System admin deletes doctors or patients user profiles, including credentials
 
 #### 4.1.3   Functional Requirements
- Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use “TBD” as a placeholder to indicate when necessary information is not yet available.
- 
- Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.
+
+Req-ID | Functional requirement
+--|--
+1.1 | A storage system is required to preserve all users information
+1.2 | The system will consist of an application that allows the admin to log in using credentials
+1.3 | The system will offer the admin an interface to create a doctor profile with specific credentials
+1.4 | The system will offer the admin an interface to create a patient profile with specific credentials
+1.5 | The system will offer the admin an interface to edit a doctor profile
+1.6 | The system will offer the admin an interface to edit a patient profile
+1.7 | The system will offer the admin an interface to delete any profile
+
 
 ### 4.2 System Feature 2 (and so on)
 
