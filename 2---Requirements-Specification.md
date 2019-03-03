@@ -169,11 +169,11 @@ For the purpose of this software solution, it is assumed that the computers used
 
 For the purpose of the first version of the product, the first page of the mobile app will include blank forms for login using username and password as well as the systolic and diastolic blood pressure measurements to be recorded. If the username and password is entered correctly, the systolic and diastolic data entered in the blank forms will be recorded to the database related to the respective user. The figure below shows a representation of the first page of mobile app for the first version can be seen below.
 
-Figure 1: First prototype phone app page which simply consists of login credentials and blood pressure data
+Figure 1: First prototype phone app page which simply consists of login credentials and blood pressure data to be sent to the database
 
-For the second iteration of the mobile app, will initially login using their username and password (Figure 2). Once successfully authenticated, the user will be automatically brought to the user profile's personal information (Figure 3). The user will have a menu option at this point to retrieve their previously recorded health metrics or to record a new reading.
+For the second iteration of the mobile app, the user will initially login using their username and password (Figure 2). Once successfully authenticated, the user will be automatically brought to the user profile's personal information (Figure 3). The user will have menu options to retrieve their previously recorded health metrics or to record a new reading.
 Taking a new reading: 
-When clicking the "New Reading" button, the user will be taken to a new page where they will be able to record their weight, heart rate, systolic and diastolic blood pressure. (Figure 4) Once the submit button is pressed, if appropriate data was entered, the current time stamp will be added to the data that was recorded.
+When clicking the "New Reading" button, the user will be taken to a new page where they will be able to record their weight, heart rate, systolic and diastolic blood pressure. (Figure 4) Once the submit button is pressed, if the data was entered correctly, the current time stamp will be added to the data that was recorded.
 Viewing previous readings:
 When clicking the "View Previous Readings" button, the user will be brought to a new page where they will be prompted to enter the time interval of the data that they are looking to retrieve. Once retrieved, the user will have the option of choosing if the data will be in text form or graph form. (Figure 5 and Figure 6)
 
@@ -192,16 +192,28 @@ The web application would have a login page requesting the user to login either 
 
 Figure 7: Web application login page for both the administrator and doctor users
 
-A doctor would be able to login into their user profile by choosing the appropriate sign in option (login as doctor) and inputting their assigned username and password. Once authenticated, the web application would bring the user to their own personal profile. From this profile, the doctor would be able to access the personal information for any patient profile assigned to them. To access this information, the doctor can navigate to a menu that would contain all assigned patients where a click on the patient's name would navigate the user to the patient's personal profile information. On this page, the user would then be able to navigate to the patient's recorded health metrics. When viewing the health metrics, the user would have the option of either viewing the patient data as a simple data table or as a graphical illustration over time. The figures below show the various pages mentioned above.
+A doctor would be able to login into their user profile by choosing the appropriate sign in option (login as doctor) and inputting their assigned username and password. Once authenticated, the web application would bring the user to their own personal profile. (Figure 8) From this profile, the doctor would be able to access the personal information for any patient profile assigned to them. To access this information, the doctor can navigate to a menu that would contain all assigned patients (as seen to the right of figure 8) where a click on the patient's name would navigate the user to the patient's personal profile information. (Figure 9) On this page, the doctor would then be able to navigate to the patient's recorded health metrics. When viewing the health metrics, the user would have the option of either viewing the patient data in a table or as a graphical illustration. (Figure 10 and Figure 11)
 
-PICTURE 1...
-PICTURE 2...
-PICTURE 3...
-PICTURE 4...
+Figure 8: Representation of the user profile page of a doctor user
 
-An administrator would be able to login into their user profile by choosing the appropriate sign in option (login as admin) and inputting their assigned username and password. Once authenticated, the web application would bring the user to a dashboard consisting of various functions mentioned in section 2.2. The figure below shows an example of the page that appears when the administrator has successfully logged in.
+Figure 9: Representation of what a doctor user sees when navigating to a patient's information
 
-FIGURE 1...
+Figure 10: Representation of what is shown to a doctor when looking at the patient's recorded data in table format.
+
+Figure 11: Representation of what is shown to a doctor when looking at the patient's recorded data in graphical format.
+
+
+An administrator would be able to login into their user profile by choosing the appropriate sign in option (login as admin) and inputting their username and password. Once authenticated, the web application would bring the user to a dashboard consisting of various functions mentioned in section 2.2. Figures 12 to 16 show the menu options for each administrator function.
+
+FIGURE 12: Representation of administrator dashboard when initially signing in
+
+Figure 13: Representation of web app page when creating a new profile
+
+Figure 14: Representation of web app page when assigning a patient profile to a doctor profile
+
+Figure 15: Representation of web app page when deleting a profile
+
+Figure 16: Representation of web page when re-assigning user access
 
 ### 3.2 Hardware Interfaces
 
@@ -209,16 +221,16 @@ Since neither the mobile application or the web application have any designated 
 
 ### 3.3 Software Interfaces
 
-HealthApp requires an Android operating system with long term support to be working on the mobile app in order for the mobile app to run properly. The web application will need the latest version of Microsoft Edge, Safari, Google Chrome or Firefox to run as expected.
+MobiHealth requires an Android operating system with long term support to be working on the mobile device in order for the mobile app to run properly. The web application will need the latest version of Microsoft Edge, Safari, Google Chrome or Firefox to run as expected.
 
 The back end of both applications are built using Django Web Framework on a Linux - Ubuntu 18.04.1 LTS operating system. The database used is MySQL, the cloud hosting service used is Heroku. 
 
-The web application is built using Django and the mobile application is built using Android Studio.
+The web application is built using Django templates in conjunction with CSS and HTML and the mobile application is built using Android Studio.
 
 
 ### 3.4 Communications Interfaces
 
-HealthApp requires an internet connection to install latest updates to mobile app or web app. The communication between the major modules (ie. database, back end logic, api processor, mobile app and web app) will be achieved via REST APIs using JSON file formats.
+MobiHealth requires an internet connection to install latest updates to mobile app or web app. The communication between the major modules (ie. database, django apps and web app) will be achieved via REST APIs using JSON file formats. The APIs are built using Django's REST framework.
 
 ## 4. System Features
 
@@ -320,9 +332,9 @@ To build the minimum viable product, the system should implement features number
 
 ### 5.1 Performance Requirements
 
-* **Speed** - The system will have a response time of less than 1 second for any given operation, inclusing those performed by the system admin, the doctor, or the patient
+* **Speed** - The system will have a response time of less than 1 second for any given operation, including those performed by the system admin, the doctor, or the patient
 * **Availability** - The system will not be unavailable for more than 10 minutes per month
-* **Throghput** - The system will handle transactions of up to 2000 users without reduction in the speed
+* **Throughput** - The system will handle transactions of up to 2000 users without reduction in the speed
 
 ### 5.2 Safety Requirements
 
