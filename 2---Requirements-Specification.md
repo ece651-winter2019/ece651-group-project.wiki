@@ -83,6 +83,7 @@ MobiHealth is a tool that people can use to track their blood pressure over time
 
 MobiHealth was developed for patients who are interested in tracking their own blood pressure or family doctors interested in gaining a greater insight into the blood pressure behavior of their respective patients. This is a stand-alone product that is not meant to be combined with other software tools providing similar capabilities. A simple diagram of the overall system can be seen below.
 ![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Planning/Images/overall_system.png)
+Figure 1: Simple diagram of MobiHealth's overall system
 
 ### 2.2 Product Functions
 
