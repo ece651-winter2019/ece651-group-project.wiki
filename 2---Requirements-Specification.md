@@ -345,7 +345,7 @@ All of the software that makes the product must follow software engineering prin
 * Maintainability
 * Usability
 
-Other principles that should be observed are: adaptability, flexibility, interoperability, portability, reliability, reusability, and robustness. More details on these requirements will be added soon.
+Other principles that should be observed are: adaptability, flexibility, interoperability, portability, reliability, reusability, and robustness. **Specific details on these requirements will be added soon**.
 
 ### 5.5 Business Rules
 TBD
