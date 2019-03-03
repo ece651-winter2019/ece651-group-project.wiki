@@ -1,6 +1,43 @@
 # 1.0 Unit testing
 
-## 1.1 Mobile App
+## Mobile App
+### Mobile Application is developed within Android Studio development environment. Android Studio has very good support for testing.
+Right now, as we are mainly focused on android based communication, UI, and module design and development, we use AndroidJunit4 for unit testing and Android espresso framework for automated UI testing. While development moves forward in the future we may consider using the Mockito framework to support more non-android related module testing, for example, OCR module.
+### Testing Environment Setup 
+#### For Unit Testing
+* In the Android Studio project, local unit tests source files need to store at this location module-name/src/test/java/. This directory already exists when a new project was created.
+* Configure dependencies setup within Gradle script build.gradle file
+
+> `dependencies {`
+> `...`
+>    `testImplementation 'junit:junit:4.12'`
+> `...`
+> `}`
+
+#### For Espresso - UI Testing
+* In the Android Studio project, local unit tests source files need to store at this location module-name/src/androidTest/java/. This directory already exists when a new project was created.
+* Dependencies setup within Gradle script build.gradle file for Espresso framework. 
+
+>  `dependencies {`
+> `...`
+>     `androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2'`
+> `...`
+> `}`
+
+##### Testing Example
+* Here is an example of the signupactivity test, it shows how the testing script is interaction with actual signupactivity java class. 
+>  `public class SignupActivityTest {`
+
+>     `@Rule`
+>     `public ActivityTestRule<SignupActivity> mActivityRule = new ActivityTestRule<>(SignupActivity.class);`
+
+>     `@Test`
+>     `public void user_signup() throws InterruptedException {`
+>         `onView(withId(R.id.userName)).perform(typeText("tliu"));`
+>         `onView(withId(R.id.password)).perform(typeText("tlkwonca"));`
+>         `onView(withId(R.id.sign_in_button)).perform(click());`
+>     `}`
+> `}`
 
 
 # 2.0 Integration Testing
