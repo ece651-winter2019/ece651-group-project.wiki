@@ -69,17 +69,12 @@ HealthApp is a tool that people can use to track their blood pressure over time 
 
 ### 1.5 References
 
-HealthApp GitHub page:
+[[1](https://github.com/ece651-winter2019/ece651-group-project)] MobiHealth GitHub page
 
-https://github.com/ece651-winter2019/ece651-group-project
+[[2](https://web.cs.dal.ca/~hawkey/3130/srs_template-ieee.doc)] IEEE Software Requirements Specifications Template
 
-IEEE Software Requirements Specifications Template:
+[[3](http://www.cse.chalmers.se/~feldt/courses/reqeng/examples/srs_example_2010_group2.pdf)] IEEE Software Requirements Specifications Example
 
-https://web.cs.dal.ca/~hawkey/3130/srs_template-ieee.doc
-
-IEEE Software Requirements Specifications Example:
-
-http://www.cse.chalmers.se/~feldt/courses/reqeng/examples/srs_example_2010_group2.pdf
 
 ## 2. Overall Description
 
@@ -135,13 +130,13 @@ When navigating to the web app, a form will appear for the administrator to ente
 
 ### 2.3 User Classes and Characteristics
 
-There are three types of users that are intended to interact with the system: patient users of the mobile application, doctor users for the web application and administrators for the web application. Each of the three types of users have a different use characteristic of the system and therefore will have separate requirements.
+There are **three types of users** that are intended to interact with the system: patient users of the mobile application, doctor users for the web application and administrators for the web application. Each of the three types of users have a different use characteristic of the system and therefore will have separate requirements.
 
-The patient mobile app users are intended to only access their personal data, health metric data and record new data for their health metrics.
+**The patient** mobile app users are intended to only access their personal data, health metric data and record new data for their health metrics.
 
-The doctor web app users are intended to have access to their own personal information, their assigned patients' personal information and recorded health metrics. Doctors cannot access patient information that has not been assigned to their profile.
+**The doctor** web app users are intended to have access to their own personal information, their assigned patients' personal information and recorded health metrics. Doctors cannot access patient information that has not been assigned to their profile.
 
-The admin web app users are intended to be given control of all profiles in the system, being capable of creating new profiles, assigning appropriate access to each profile, deleting old profiles, deleting specific data if necessary and assigning patient profiles to doctor profiles.
+**The system admin** web app users are intended to be given control of all profiles in the system, being capable of creating new profiles, assigning appropriate access to each profile, deleting old profiles, deleting specific data if necessary and assigning patient profiles to doctor profiles.
 
 ### 2.4 Operating Environment
 
@@ -230,13 +225,11 @@ HealthApp requires an internet connection to install latest updates to mobile ap
 
 The system features are designed with the purpose of addressing the features highlighted in the user stories.
 
-Type of user | User story |
+User | User story |
 --|--|
-Patient | As a patient using the mobile app, I want the app to request credentials so nobody else can submit health data under my profile|
-Patient | As a patient using the mobile app, I want to fill a form with my blood pressure and heart rate and submit it by pressing a button |
-Doctor | As a doctor using the web application, I want the app to request credentials so nobody else can see the health data from the patients I am monitoring|
+Sys Admin | As a system admin using the web application, I want to manage all the user profiles in the database, which includes creating, editing, or deleting any user profile|
 Doctor | As a doctor using the web application, I want to see the list of patients I am monitoring, pick any and have a tabular report of his/her health variables|
-
+Patient | As a patient using the mobile app, I want to fill a form with my blood pressure and heart rate and submit it by pressing a button |
 
 Initially, the MobiHealth system is decomposed into multiple features which in turn are further decomposed into functional requirements. Every feature is graded according to two criteria: business importance and ease of realization. Where one (1) means low and ten (10) means high. **The minimum viable product (MVP) for this system will include any features with business importance equals ten** (10). Additional features with lower business importance will be considered for future releases of the system depending on the user input and available resources.
 
@@ -327,22 +320,38 @@ To build the minimum viable product, the system should implement features number
 ## 5. Other Nonfunctional Requirements
 
 ### 5.1 Performance Requirements
-If there are performance requirements for the product under various circumstances, state them here and explain their rationale, to help the developers understand the intent and make suitable design choices. Specify the timing relationships for real time systems. Make such requirements as specific as possible. You may need to state performance requirements for individual functional requirements or features.
+
+* **Speed** - The system will have a response time of less than 1 second for any given operation, inclusing those performed by the system admin, the doctor, or the patient
+* **Availability** - The system will not be unavailable for more than 10 minutes per month
+* **Throghput** - The system will handle transactions of up to 2000 users without reduction in the speed
 
 ### 5.2 Safety Requirements
-Specify those requirements that are concerned with possible loss, damage, or harm that could result from the use of the product. Define any safeguards or actions that must be taken, as well as actions that must be prevented. Refer to any external policies or regulations that state safety issues that affect the product’s design or use. Define any safety certifications that must be satisfied.
+
+* **Backups** - The system must have a backup mechanism to guarantee a probability of <0.05% of data loss
+* **Power supply** -  The system must guarantee a continuous power supply to keep the servers up at least 99.9% of time
 
 ### 5.3 Security Requirements
-Specify any requirements regarding security or privacy issues surrounding use of the product or protection of the data used or created by the product. Define any user identity authentication requirements. Refer to any external policies or regulations containing security issues that affect the product. Define any security or privacy certifications that must be satisfied.
+
+* **Authentication** - Only authorized users can access data and the level of access must be controlled by assigning credentials to user profiles
+* **Confidentiality** - All the data must be encrypted to prevent unauthorized use in case of a data leak
 
 ### 5.4 Software Quality Attributes
-Specify any additional quality characteristics for the product that will be important to either the customers or the developers. Some to consider are: adaptability, availability, correctness, flexibility, interoperability, maintainability, portability, reliability, reusability, robustness, testability, and usability. Write these to be specific, quantitative, and verifiable when possible. At the least, clarify the relative preferences for various attributes, such as ease of use over ease of learning.
+
+All of the software that makes the product must follow software engineering principles in the following preference:
+
+* Availability
+* Correctness
+* Testability
+* Maintainability
+* Usability
+
+Other principles that should be observed are: adaptability, flexibility, interoperability, portability, reliability, reusability, and robustness. More details on these requirements will be added soon.
 
 ### 5.5 Business Rules
-List any operating principles about the product, such as which individuals or roles can perform which functions under specific circumstances. These are not functional requirements in themselves, but they may imply certain functional requirements to enforce the rules.
+TBD
 
 ## 6. Other Requirements
-Define any other requirements not covered elsewhere in the SRS. This might include database requirements, internationalization requirements, legal requirements, reuse objectives for the project, and so on. Add any new sections that are pertinent to the project.
+TBD
 
 ### Appendix A: Glossary
 Define all the terms necessary to properly interpret the SRS, including acronyms and abbreviations. You may wish to build a separate glossary that spans multiple projects or the entire organization, and just include terms specific to a single project in each SRS.
