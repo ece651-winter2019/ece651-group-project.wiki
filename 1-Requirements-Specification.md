@@ -170,6 +170,7 @@ For the purpose of this software solution, it is assumed that the computers used
 
 For the purpose of the first version of the product, the first page of the mobile app will include blank forms for login using username and password as well as the systolic and diastolic blood pressure measurements to be recorded. If the username and password is entered correctly, the systolic and diastolic data entered in the blank forms will be recorded to the database related to the respective user. The figure below shows a representation of the first page of mobile app for the first version can be seen below.
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%202.jpg)
 Figure 2: First prototype phone app page which simply consists of login credentials and blood pressure data to be sent to the database
 
 For the second iteration of the mobile app, the user will initially login using their username and password (Figure 3). Once successfully authenticated, the user will be automatically brought to the user profile's personal information (Figure 4). The user will have menu options to retrieve their previously recorded health metrics or to record a new reading.
@@ -178,42 +179,56 @@ When clicking the "New Reading" button, the user will be taken to a new page whe
 Viewing previous readings:
 When clicking the "View Previous Readings" button, the user will be brought to a new page where they will be prompted to enter the time interval of the data that they are looking to retrieve. Once retrieved, the user will have the option of choosing if the data will be in text form or graph form. (Figure 6 and Figure 7)
 
-
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%203.jpg)
 Figure 3: Initial mobile app page prior to logging in
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%204.jpg)
 Figure 4: Personal profile page that appears when a patient logs into their account
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%205.jpg)
 Figure 5: Mobile App page where patient has the opportunity to record new data.
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%206.jpg)
 Figure 6: Representation of previously recorded data in table format
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%207.jpg)
 Figure 7: Representation of previously recorded data in graph format
 
 The web application would have a login page requesting the user to login either as a doctor or an administrator as seen in the figure below.
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%208.jpg)
 Figure 8: Web application login page for both the administrator and doctor users
 
 A doctor would be able to login into their user profile by choosing the appropriate sign in option (login as doctor) and inputting their assigned username and password. Once authenticated, the web application would bring the user to their own personal profile. (Figure 9) From this profile, the doctor would be able to access the personal information for any patient profile assigned to them. To access this information, the doctor can navigate to a menu that would contain all assigned patients (as seen to the right of figure 9) where a click on the patient's name would navigate the user to the patient's personal profile information. (Figure 10) On this page, the doctor would then be able to navigate to the patient's recorded health metrics. When viewing the health metrics, the user would have the option of either viewing the patient data in a table or as a graphical illustration. (Figure 11 and Figure 12)
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%209.jpg)
 Figure 9: Representation of the user profile page of a doctor user
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%2010.jpg)
 Figure 10: Representation of what a doctor user sees when navigating to a patient's information
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%2011.jpg)
 Figure 11: Representation of what is shown to a doctor when looking at the patient's recorded data in table format.
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%2012.jpg)
 Figure 12: Representation of what is shown to a doctor when looking at the patient's recorded data in graphical format.
 
 
 An administrator would be able to login into their user profile by choosing the appropriate sign in option (login as admin) and inputting their username and password. Once authenticated, the web application would bring the user to a dashboard consisting of various functions mentioned in section 2.2. Figures 13 to 17 show the menu options for each administrator function.
 
-FIGURE 13: Representation of administrator dashboard when initially signing in
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%2013.jpg)
+Figure 13: Representation of administrator dashboard when initially signing in
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%2014.jpg)
 Figure 14: Representation of web app page when creating a new profile
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%2015.jpg)
 Figure 15: Representation of web app page when assigning a patient profile to a doctor profile
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%2016.jpg)
 Figure 16: Representation of web app page when deleting a profile
 
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Requirements/Images/Req%20Spec%20-%20Figure%2017.jpg)
 Figure 17: Representation of web page when re-assigning user access
 
 ### 3.2 Hardware Interfaces
