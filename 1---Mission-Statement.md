@@ -2,7 +2,7 @@
 
 The goal of this project is to build a cloud-based personal health management system. Personalized health management system can help patients to track their health related data comfortably, increase prevention, detect risks and make the communication between patient and doctor easier and more efficient.
 
-![System description](https://github.com/ece651-winter2019/ece651-group-project/blob/updating_mission_stat_images/Softdev-lifecycle/Planning/Images/wiki%20mission%20statement.svg)
+![System description](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Planning/Images/wiki%20mission%20statement.svg)
 
 Server-side application is deployed on a service-based cloud server. The frontend is a smartphone app. In the first phase, an Android phone is considered as a client device, it is possible to expand to an iPhone app in the next phase. Also, the initial version of the system will only capture blood pressure and heart rate information. Once this data is succesfully captured and processed, the system capabilities could expand to add more information such as gym workout information, etc.
 
