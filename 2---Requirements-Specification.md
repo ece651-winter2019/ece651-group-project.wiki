@@ -94,7 +94,8 @@ HealthApp was developed for everyone who is interested in tracking their own blo
 
 User stories |
 --|
- *As a patient using the*|
+As a patient using the mobile app, I want the app to request credentials so nobody else can submit health data under my profile|
+As a patient using the mobile app, I want to fill a form with my blood pressure and heart rate and submit it by pressing a button |
 
 When opening the mobile app, a form will appear for the patient to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
 * First name
