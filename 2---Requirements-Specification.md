@@ -242,7 +242,7 @@ Sys Admin | As a system admin using the web application, I want to manage all th
 Doctor | As a doctor using the web application, I want to see the list of patients I am monitoring, pick any and have a tabular report of his/her health variables|
 Patient | As a patient using the mobile app, I want to fill a form with my blood pressure and heart rate and submit it by pressing a button |
 
-Initially, the MobiHealth system is decomposed into multiple features which in turn are further decomposed into functional requirements. Every feature is graded according to two criteria: business importance and ease of realization. Where one (1) means low and ten (10) means high. **The minimum viable product (MVP) for this system will include any features with business importance equals ten** (10). Additional features with lower business importance will be considered for future releases of the system depending on the user input and available resources.
+Initially, the MobiHealth system is decomposed into multiple features which in turn are further decomposed into functional requirements. Every feature is graded according to two criteria: business importance and ease of realization. Where one (1) means low and ten (10) means high. **The minimum viable product (MVP) for this system will include any features with business importance equal to ten** (10). Additional features with lower business importance will be considered for future releases of the system depending on the user input and available resources.
 
 Feature | Business importance | Ease of realization | Priority
 --| -- | -- | --
@@ -259,7 +259,7 @@ Only the features with high priority will be considered in detail at this stage.
 
 #### 4.1.1   Description and Priority
 
-Feature 1 is of high priority for the business. Before any other user accesses or uses the system, an administrator should be able to create profiles for the initial set of users, which includes both doctors and patients. The profile information related to the system administrator, the doctors, and the patients should be preserved in a long term storage system. This feature has a significant risk because if it is not implemented the entire system will not be viable and will, therefore, be cancelled.
+Feature 1 is of high priority for the business. Before any other user accesses or uses of the system, an administrator should be able to create profiles for the initial set of users, which includes both doctors and patients. The profile information related to the system administrator, the doctors, and the patients should be preserved in a long term storage system. This feature has a significant risk because if it is not implemented the entire system will not be viable and will, therefore, be cancelled.
 
 #### 4.1.2   Stimulus/Response Sequences
 
@@ -286,7 +286,7 @@ Req-ID | Functional requirement
 
 #### 4.2.1   Description and Priority
 
-Feature 2 is of high priority for the business. A doctor should be able to log in onto the system by using his/her credentials and then look at the health information of the patients under his/her supervision. Once the doctor log into the system he/she can select a particular patient and see a tabular report that includes blood pressure and heart rate. This feature has a significant risk because if it is not implemented the entire system will not be viable and will, therefore, be cancelled.
+Feature 2 is of high priority for the business. A doctor should be able to log in into the system by using his/her credentials and then look at the health information of the patients under his/her supervision. Once the doctor log into the system he/she can select a particular patient and see a tabular report that includes blood pressure and heart rate. This feature has a significant risk because if it is not implemented the entire system will not be viable and will, therefore, be cancelled.
 
 #### 4.2.2   Stimulus/Response Sequences
 
