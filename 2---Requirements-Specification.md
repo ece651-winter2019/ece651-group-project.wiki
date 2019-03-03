@@ -92,11 +92,6 @@ HealthApp was developed for everyone who is interested in tracking their own blo
 
 #### Patient on Mobile App
 
-User stories |
---|
-As a patient using the mobile app, I want the app to request credentials so nobody else can submit health data under my profile|
-As a patient using the mobile app, I want to fill a form with my blood pressure and heart rate and submit it by pressing a button |
-
 When opening the mobile app, a form will appear for the patient to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
 * First name
 * Last name
@@ -115,7 +110,7 @@ The patient would then be able to navigate to another page to record their curre
 
 On this page, once all data has been filled out correctly, a "Save" button will record this data to their personal profile database. A "Success" message will appear with all information was inputted correctly and saved to the database.
 
-Doctor on Web App:
+#### Doctor on Web App
 
 When navigating to the web app, a form will appear for the doctor to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
 * First Name
@@ -128,7 +123,7 @@ The doctor would then be able to navigate to access the personal information of 
 
 The doctor would not be able to alter any of the patient's data.
 
-Admin on Web App:
+#### Admin on Web App
 
 When navigating to the web app, a form will appear for the administrator to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing a general dashboard consisting of the following functions:
 * New profile: Create a new user profile and assign the appropriate access. This profile creation would cover both patient and doctor users.
@@ -232,6 +227,16 @@ The web application is built using Django and the mobile application is built us
 HealthApp requires an internet connection to install latest updates to mobile app or web app. The communication between the major modules (ie. database, back end logic, api processor, mobile app and web app) will be achieved via REST APIs using JSON file formats.
 
 ## 4. System Features
+
+The system features are designed with the purpose of addressing the features highlighted in the user stories.
+
+Type of user | User story |
+--|--|
+Patient | As a patient using the mobile app, I want the app to request credentials so nobody else can submit health data under my profile|
+Patient | As a patient using the mobile app, I want to fill a form with my blood pressure and heart rate and submit it by pressing a button |
+Doctor | As a doctor using the web application, I want the app to request credentials so nobody else can see the health data from the patients I am monitoring|
+Doctor | As a doctor using the web application, I want to see the list of patients I am monitoring, pick any and have a tabular report of his/her health variables|
+
 
 Initially, the MobiHealth system is decomposed into multiple features which in turn are further decomposed into functional requirements. Every feature is graded according to two criteria: business importance and ease of realization. Where one (1) means low and ten (10) means high. **The minimum viable product (MVP) for this system will include any features with business importance equals ten** (10). Additional features with lower business importance will be considered for future releases of the system depending on the user input and available resources.
 
