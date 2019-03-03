@@ -1,4 +1,4 @@
-### Overview
+### Mission Statement
 
 The goal of this project is to build a cloud-based personal health management system. The personalized health management system can help patients to track their health-related data comfortably, increase prevention, detect risks and make the communication between patient and doctor easier and more efficient.
 
