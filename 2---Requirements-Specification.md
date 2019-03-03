@@ -90,7 +90,7 @@ HealthApp was developed for everyone who is interested in tracking their own blo
 
 ### 2.2 Product Functions
 
-Patient on Mobile App:
+#### Patient on Mobile App:
 
 When opening the mobile app, a form will appear for the patient to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
 * First name
