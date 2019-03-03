@@ -1,6 +1,6 @@
 # 1.0 Unit testing
 
-## Mobile App
+## 1.1 Mobile App
 ### Mobile Application is developed within Android Studio development environment. Android Studio has very good support for testing.
 Right now, as we are mainly focused on android based communication, UI, and module design and development, we use AndroidJunit4 for unit testing and Android espresso framework for automated UI testing. While development moves forward in the future we may consider using the Mockito framework to support more non-android related module testing, for example, OCR module.
 ### Testing Environment Setup 
