@@ -1,5 +1,5 @@
 # Software Requirements Specification
-## For HealthApp
+## For MobiHealth
 Version 1.0 approved
 
 Prepared by G. Richard, A. Kulas, J. Carillo, T. Liu, S. Akuma, A. Ahmed
@@ -56,7 +56,7 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1 Purpose 
-The purpose of this document is to present a detailed description of the HealthApp developed as part of ECE651 course project at University of Waterloo. It will illustrate the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.
+The purpose of this document is to present a detailed description of MobiHealth developed as part of ECE651 course project at University of Waterloo. It will illustrate the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.
 
 ### 1.2 Document Conventions
 This document was created based on the IEEE template for System Requirement Specification Documents.
@@ -66,7 +66,7 @@ This document was created based on the IEEE template for System Requirement Spec
 * Doctors interested in using this app as a tool to better understand their patient's blood pressure fluctuation 
 
 ### 1.4 Product Scope
-HealthApp is a tool that people can use to track their blood pressure over time as well as providing this information to their family doctor to be used as a tool to provide further insight into the health metrics of their patient. Users can create their own user profiles to be used as the basis for tracking blood pressure data. Patients and their respective doctors can view the blood pressure data via visual illustrations as well as hard values.
+MobiHealth is a tool that people can use to track their blood pressure over time as well as providing this information to their family doctor to be used as a tool to provide further insight into the health metrics of their patients. Users can access their own user profiles to be used as the basis for tracking their personal health metric. Patients and their respective doctors can view the health metrics data via visual illustrations as well as in table format.
 
 ### 1.5 References
 
@@ -81,12 +81,12 @@ HealthApp is a tool that people can use to track their blood pressure over time 
 
 ### 2.1 Product Perspective
 
-HealthApp was developed for everyone who is interested in tracking their own blood pressure or family doctors interested in gaining a greater insight into the blood pressure behaviour of their respective patients. This is a stand-alone product that is not meant to be combined with other software tools providing similar capabilities. A simple diagram of the overall system can be seen below.
+MobiHealth was developed for patients who are interested in tracking their own blood pressure or family doctors interested in gaining a greater insight into the blood pressure behavior of their respective patients. This is a stand-alone product that is not meant to be combined with other software tools providing similar capabilities. A simple diagram of the overall system can be seen below.
 ![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Planning/Images/overall_system.png)
 
 ### 2.2 Product Functions
 
-#### Patient on Mobile App
+#### 2.2.1 Patient on Mobile App
 
 When opening the mobile app, a form will appear for the patient to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
 * First name
@@ -104,30 +104,28 @@ The patient would then be able to navigate to another page to record their curre
 * Systolic Blood Pressure
 * Diastolic Blood Pressure
 
-On this page, once all data has been filled out correctly, a "Save" button will record this data to their personal profile database. A "Success" message will appear with all information was inputted correctly and saved to the database.
+On this page, once all data has been filled out correctly, a "Submit" button will record this data to their personal profile database.
 
-#### Doctor on Web App
+#### 2.2.2 Doctor on Web App
 
-When navigating to the web app, a form will appear for the doctor to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
+When navigating to the web app, a form will appear for the doctor to enter their unique login credentials, consisting of a unique username and password created by the system administrator. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing their user profile information consisting of the following:
 * First Name
 * Last Name
 * Contact Email
 * Phone Number
 * Home address consisting of street, city, state/province, country and postal code
 
-The doctor would then be able to navigate to access the personal information of a specific patient assigned to them. The doctor would not be able to access patient information that is not assigned to them. With the appropriate access, the doctor would also be able to access the patient's recorded health metrics (systolic pressure, diastolic pressure, heart rate and weight). The data could be presented in a graphical format or as simple text. 
+The doctor would then be able to navigate to access the personal information of a specific patient assigned to them. The doctor would not be able to access patient information that is not assigned to them. With the appropriate access, the doctor would also be able to access the patient's recorded health metrics (systolic pressure, diastolic pressure, heart rate and weight). The data could be presented in a graphical format or in a table format. 
 
 The doctor would not be able to alter any of the patient's data.
 
-#### Admin on Web App
+#### 2.2.3 Admin on Web App
 
 When navigating to the web app, a form will appear for the administrator to enter their unique login credentials, consisting of a unique username and password created by admin. Filling out these forms with the appropriate credentials and pressing the Login button would bring the user to a page showing a general dashboard consisting of the following functions:
 * New profile: Create a new user profile and assign the appropriate access. This profile creation would cover both patient and doctor users.
-* Add/remove patient-doctor relationship: Assign/Remove a patient to/from a doctor's profile
+* Assign patient to a doctor: Assign/Remove a patient to/from a doctor's profile
 * Remove profile: Delete a user profile
-* Modify user access: Modify the access for a specific profile
-* Modify user data: Modify profile and recorded information for a specific profile
-* View data: View a specific profile's personal information and recorded health metrics
+* Modify user type: Modify the access for a specific profile
 
 ### 2.3 User Classes and Characteristics
 
@@ -137,7 +135,7 @@ There are **three types of users** that are intended to interact with the system
 
 **The doctor** web app users are intended to have access to their own personal information, their assigned patients' personal information and recorded health metrics. Doctors cannot access patient information that has not been assigned to their profile.
 
-**The system admin** web app users are intended to be given control of all profiles in the system, being capable of creating new profiles, assigning appropriate access to each profile, deleting old profiles, deleting specific data if necessary and assigning patient profiles to doctor profiles.
+**The system admin** web app users are intended to be given control of all profiles in the system, being capable of creating new profiles, assigning appropriate access to each profile, deleting old profiles and assigning patient profiles to doctor profiles.
 
 ### 2.4 Operating Environment
 
@@ -145,7 +143,7 @@ The front end mobile app will be intended to operate in Android Operating System
 
 The front end web application will be designed to operate in the following web browsers: Firefox, Google Chrome, Microsoft Edge and Safari.
 
-The backend for both the mobile app and web app will be created to be compatible with Linux OS, Ubuntu 18.04.1 LTS.
+The back end for both the mobile app and web app will be created to be compatible with Linux OS, Ubuntu 18.04.1 LTS.
 
 ### 2.5 Design and Implementation Constraints
 
@@ -153,7 +151,7 @@ The mobile phone and computer using the mobile app and web application, respecti
 
 Both the web application and mobile application will be constrained by the capacity of the database. Since the database is shared between the two apps, it may be forced to queue incoming requests and therefore increase time delay until appropriate data is fetched for the requested user.
 
-The web app and mobile app must implement at the very least the minimum acceptable software security standards for the health industry (ie. ISO 27001 or HIPAA)
+The web app and mobile app must implement, at the very least, a user authentication process that keeps the user's credentials hidden at all times.
 
 All modules using the same programming language shall follow the same coding style guide.
 
