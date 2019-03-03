@@ -39,7 +39,7 @@ Right now, as we are mainly focused on android based communication, UI, and modu
 >     `}`
 > `}`
 
-In this example, the test function ***user_signup*** is setting username and password to editview on signupactivity, and then perform click action on sig_in_button of signupactivity. By doing these actions, the function is operated signupactivity automatically android emulator or android phone. The developer could check network transaction data to make sure the mobile app is interactive with the server correctly. 
+In this example, the test function ***user_signup*** is setting username and password to editview on signupactivity, and then perform click action on sig_in_button of signupactivity. By doing these actions, the function operates signupactivity automatically on an android emulator or android phone. The developer could check network transaction data to make sure the mobile app is interactive with the server correctly. 
 
 # 2.0 Integration Testing
 
