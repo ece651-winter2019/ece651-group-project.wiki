@@ -6,6 +6,9 @@ The architecture of the whole system is depicted in Figure 1.
 ![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Design/Images/system-architecture.svg)
 Figure 1: An overview representation of the interaction between the major modules of the system.
 
+# Database MySQL
+
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Database/docs/DataBase%20Schema.png)
 
 # Data analyzer/processor
 
