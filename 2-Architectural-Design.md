@@ -8,6 +8,8 @@ Figure 1: An overview representation of the interaction between the major module
 
 # Database MySQL
 
+Database schema design
+
 ![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Database/docs/DataBase%20Schema.png)
 
 # Data analyzer/processor
