@@ -1,6 +1,11 @@
-# 1.0 Unit testing
+# 1 Unit testing
 
-## 1.1 Mobile App
+## 1.1 Web App (backend and frontend)
+
+The Django Web Framework was used for the development of the Web Application. Django provides features for establishing communication with the database, implementation of backend logic, and frontend interface for the system admin and doctors. In terms of unit testing, Django uses the Python **unittest** library to allow developers to design and automate tests.
+
+
+## 1.2 Mobile App
 ### Mobile Application is developed within Android Studio development environment. Android Studio has very good support for testing.
 Right now, as we are mainly focused on android based communication, UI, and module design and development, we use ***AndroidJunit4*** for unit testing and Android ***espresso*** framework for automated UI testing. While development moves forward in the future we may consider using the ***Mockito*** framework to support more non-android related module testing, for example, OCR module.
 ### Testing Environment Setup 
@@ -41,8 +46,8 @@ Right now, as we are mainly focused on android based communication, UI, and modu
 
 In this example, the test function ***user_signup*** is setting username and password to editview on signupactivity, and then perform click action on sig_in_button of signupactivity. By doing these actions, the function operates signupactivity automatically on an android emulator or android phone. The developer could check network transaction data to make sure the mobile app is interactive with the server correctly. 
 
-# 2.0 Integration Testing
+# 2 Integration Testing
 
-# 3.0 System testing
+# 3 System testing
 
-# 4.0 Acceptance Testing
+# 4 Acceptance Testing
