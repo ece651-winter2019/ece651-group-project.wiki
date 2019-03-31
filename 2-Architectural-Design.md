@@ -10,7 +10,7 @@ Figure 1: An overview representation of the interaction between the major module
 
 Database schema design
 
-![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Database/docs/DataBase%20Schema.png)
+![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Database/docs/ER%20diagram%20(modified).png)
 
 # API Module
 
