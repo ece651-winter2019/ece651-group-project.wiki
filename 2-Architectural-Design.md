@@ -12,36 +12,46 @@ Database schema design
 
 ![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Database/docs/DataBase%20Schema.png)
 
-# Data analyzer/processor
+# API Module
 
-The architectural view of the data analyzing module is depicted in Figure 2 below.
+The architectural view of the API module is depicted in Figure 2 below.
 
-Figure 2: An overview representation of the interactions within the data analyzing module.
+Figure 2: An overview representation of the interactions within the API module.
 
+# Users Module
 
-# Database Command Translator
+The architectural view of the users module is depicted in Figure 3 below.
 
-The architectural view of the database command translator module is depicted in Figure 3 below.
+Figure 3: An overview representation of the interactions within the users module.
 
-Figure 3: An overview representation of the interactions within the database command translator module.
+# Doctors Module
 
-# API Processor/ Request Handler
+The architectural view of the doctors module is depicted in Figure 4 below.
 
-The architectural view of the API processor/request handler module is depicted in Figure 4 below.
+Figure 4: An overview representation of the interactions within the doctors module.
 
-Figure 4: An overview representation of the interactions within the api processor/request handler module.
+# Patients Module
 
+The architectural view of the patients module is depicted in Figure 5 below.
 
-# Web App
+Figure 5: An overview representation of the interactions within the patients module.
 
-The architectural view of the web app module is depicted in Figure 5 below.
+# Web App Back End Module
 
-Figure 5: An overview representation of the interactions within the web app module.
+The architectural view of the web app back end module is depicted in Figure 6 below.
+
+Figure 6: An overview representation of the interactions within the web app back end module.
+
+# Web App Front End Module 
+
+The architectural view of the web app front end module is depicted in Figure 7 below.
+
+Figure 7: An overview representation of the interactions within the web app front end module.
 
 # Mobile App
 
-The architectural view of the mobile app module is depicted in Figure 6 below.
+The architectural view of the mobile app module is depicted in Figure 8 below.
 
 ![](https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Design/Images/mobile_app_architecture.png)
 
-Figure 5: An overview representation of the interactions within the mobile app module.
+Figure 8: An overview representation of the interactions within the mobile app module.
