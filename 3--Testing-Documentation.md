@@ -112,4 +112,8 @@ In this test, we confirm that a doctor who has received authentication credentia
 
 # 3 System testing
 
+For the system testing, we created dummy data for five doctors who are monitoring a total number of 15 patients. For all patients, we also added specific health records. Then we went on and tested each one of the 
+
+
+
 # 4 Acceptance Testing
