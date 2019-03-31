@@ -112,8 +112,14 @@ In this test, we confirm that a doctor who has received authentication credentia
 
 # 3 System testing
 
-For the system testing, we created dummy data for five doctors who are monitoring a total number of 15 patients. For all patients, we also added specific health records. Then we went on and tested each one of the 
+For the system testing, we created dummy data for five doctors who are monitoring a total number of 15 patients. For all patients, we also added specific health records. Then we went on and tested each one of the features ranked as of high importance and priority during the requirements
 
+
+Feature | Business importance | Ease of realization | Priority
+--| -- | -- | --
+(1) A system admin manages user profiles in the system | **10** | 7 | **High**
+(2) Doctors access tabular health information of assigned patients | **10** | 6 | **High**
+(3) Patients submit their heart rate and blood pressure into a mobile app | **10** | 6 | **High**
 
 
 # 4 Acceptance Testing
