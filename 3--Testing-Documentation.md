@@ -125,12 +125,28 @@ For the system testing, we created dummy data for five doctors who are monitorin
 * All health records were inserted by the users using the mobile app.
 * Interactions of both doctors and patients with the system, to input and retrieve data successfully trigger the right functionalities and provide consistent and complete data when compared to the dummy dataset.
 
+### Functionalities evaluated in the system tests
+
 Feature | Business importance | Priority | System tested | Correct functionality
 --| -- | -- | -- | --
-(1) A system admin sees all user profiles in the system | **10** | **High**| :heavy_check_mark: | :heavy_check_mark:
+(1) A system admin manages user profiles in the system | **10** | **High**| :heavy_check_mark: | :heavy_check_mark:
 (2) Doctors access tabular health information of assigned patients | **10** | **High** | :heavy_check_mark: | :heavy_check_mark:
 (3) Patients submit their heart rate and blood pressure into a mobile app | **10** | **High** | :heavy_check_mark: | :heavy_check_mark:
 
 The table below shows what the system admin can see when retrieving the complete list of doctors and patients inserted into the system, the first user in the list is the system admin.
 
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/all-users-created.png" >
+
+Additionally, for testing the system admin features, we create four users and then proceed to delete them using the system admin interface and authorization level.
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/fout-test-users-to-delete.png" >
+
+Below we see an example of the system admin deleting a user profile.
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/deleting-one-user.png" width="500">
+
+And as a final result, we confirm that only the 20 users in the dummy dataset and the system admin remain.
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/resulting-21-users.png" >
+
+
+
+
+
