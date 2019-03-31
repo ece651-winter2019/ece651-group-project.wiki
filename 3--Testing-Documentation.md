@@ -4,7 +4,7 @@
 
 The Django Web Framework was used for the development of the Web Application. Django provides features for establishing communication with the database, implementation of backend logic, and frontend interface for the system admin and doctors. In terms of unit testing, Django uses the Python **unittest** library to allow developers to design and automate tests.
 
-The [table](https://docs.google.com/spreadsheets/d/1VRNMlDvfET3DMSyBxzhx4qwaB9Kp0Hr0huVz47D1X3Q/edit?usp=sharing) and figure below present the summary of the unitests for the 62 components of the Django Web Application. The architecture of a Django Web application is the result of the interaction among multiple sub-applications; therefore, the first column lists the number of components on each Django sub-application. The second column gives an estimate of how much source code is part of each sub-application, and finally the third column summarizes the code coverage for the components on each sub-application. 
+The [table](https://docs.google.com/spreadsheets/d/1VRNMlDvfET3DMSyBxzhx4qwaB9Kp0Hr0huVz47D1X3Q/edit?usp=sharing) and figure below present the summary of the unitests for the 62 components of the Django Web Application. The architecture of a Django Web application is the result of the interaction among multiple sub-applications; therefore, the first column lists the number of components on each Django sub-application. The second column gives an estimate of how much source code is part of each sub-application, and finally, the third column summarizes the code coverage for the components on each sub-application. 
 
 In total, **we achieve a code coverage of more than 95%** for most of the components.
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/web-app-unitest-summary.png" >
@@ -76,7 +76,7 @@ In this example, the test function ***user_signup*** is setting username and pas
 # 2 Integration Testing
 
 ## 2.1 Web App (Backend) & Mobile App
-In this test, we confirm that a patient who has received authentication credentials can login in the mobile app, input a health record, and see his/her previous health records. All communication between the Mobile App and the Web App (backend) is done through the API.
+In this test, we confirm that a patient who has received authentication credentials can log in in the mobile app, input a health record, and see his/her previous health records. All communication between the Mobile App and the Web App (backend) is done through the API.
 
 ### Preconditions
 * Patient profile already created in the system by the system admin. Including contact details, username, and password.
@@ -106,20 +106,31 @@ In this test, we confirm that a doctor who has received authentication credentia
 
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-dashboard.png" width="300"> <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-dash-meredith.png" width="300">
 
-* The doctor can see the health records of a specific patient by pressing a button besides the patient's name.
+* The doctor can see the health records of a specific patient by pressing a button beside the patient's name.
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-meredith-records.png" width="500">
 
 
 # 3 System testing
 
-For the system testing, we created dummy data for five doctors who are monitoring a total number of 15 patients. For all patients, we also added specific health records. Then we went on and tested each one of the features ranked as of high importance and priority during the requirements
+For the system testing, we created dummy data for five doctors who are monitoring a total number of 15 patients. For all patients, we also added specific health records. Then we went on and tested the whole system to verify that all of the features ranked as of high importance and priority during the requirements specification stage work properly.
 
+### Preconditions
+* The whole system is correctly deployed in the CI platform and hosted in Heroku.
+* The dummy data is ready, including usernames and passwords, and the relations between doctors, patients, and health records are all consistent.
 
-Feature | Business importance | Ease of realization | Priority
---| -- | -- | --
-(1) A system admin manages user profiles in the system | **10** | 7 | **High**
-(2) Doctors access tabular health information of assigned patients | **10** | 6 | **High**
-(3) Patients submit their heart rate and blood pressure into a mobile app | **10** | 6 | **High**
+### Postconditions
+* All the users, including doctors and patients were created into the system by the system admin.
+* All relations between doctors and patients were set up by the system admin.
+* All users received usernames and passwords to access the web app (doctors) or mobile app (patients) accordingly.
+* All health records were inserted by the users using the mobile app.
+* Interactions of both doctors and patients with the system, to input and retrieve data successfully trigger the right functionalities and provide consistent and complete data when compared to the dummy dataset.
 
+Feature | Business importance | Priority | System tested | Correct functionality
+--| -- | -- | -- | --
+(1) A system admin manages user profiles in the system | **10** | **High**| :heavy_check_mark: | :heavy_check_mark:
+(2) Doctors access tabular health information of assigned patients | **10** | **High** | :heavy_check_mark: | :heavy_check_mark:
+(3) Patients submit their heart rate and blood pressure into a mobile app | **10** | **High** | :heavy_check_mark: | :heavy_check_mark:
 
-# 4 Acceptance Testing
+The table below shows the complete list of doctors and patients inserted into the system, the first user in the list is the system admin.
+
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/all-users-created.png" >
