@@ -13,7 +13,7 @@ The figure below summarizes the results of unitests for all the components in th
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/all-app-summary.png" width="600">
 
 Additionally, we can look at an example of a particular unitest below:
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/my-unitest-example.png" width="600">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/my-unitest-example.png" width="450">
 
 ### Testing Environment Setup 
 #### For Unit Testing
