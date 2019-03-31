@@ -66,7 +66,7 @@ In this test, we confirm that a patient who has received authentication credenti
 
 ### Preconditions
 * Patient profile already created in the system by the system admin. Including contact details, username, and password.
-* Patient profile associated with a doctor in the system
+* Patient profile associated with a doctor in the system.
 * Patient with the MobiHealth App already installed in a compatible Android device.
 
 ### Postconditions
@@ -78,6 +78,23 @@ In this test, we confirm that a patient who has received authentication credenti
 
 
 ## 2.2 Web App (Backend) & Web App (Frontend)
+In this test, we confirm that a doctor who has received authentication credentials can login in the mobile app, see a list of his/her patients, and look at the health records of any of those patients in more detail.
+
+### Preconditions
+* Doctor profile already created in the system by the system admin. Including contact details, assigned patients, username, and password.
+* Health records data from a patient associated with this doctor.
+
+### Postconditions
+* The doctor signs in successfully into the system using his/her username and password.
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-doc-login.png" width="500">
+
+* The doctor sees a dashboard with a list of the patients he/she is monitoring.
+
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-dashboard.png" width="300"> <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-dash-meredith.png" width="300">
+
+* The doctor can see the health records of a specific patient by pressing a button besides the patient's name.
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-meredith-records.png" width="500">
+
 
 # 3 System testing
 
