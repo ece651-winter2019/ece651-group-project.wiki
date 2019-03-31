@@ -12,17 +12,20 @@ In total, **we achieve a code coverage of more than 95%** for most of the compon
 
 ## 1.2 Mobile App
 ### Mobile Application is developed within Android Studio development environment. Android Studio has very good support for testing.
-Right now, as we are mainly focused on android based communication, UI, and module design and development, we use ***AndroidJunit4*** for unit testing and Android ***espresso*** framework for automated UI testing. While development moves forward in the future we may consider using the ***Mockito*** framework to support more non-android related module testing, for example, OCR module.
+Right now, as we are mainly focused on androidSDK based communication, UI, and module design and development, we use ***AndroidJunit4*** and Android ***espresso*** framework for automated unit UI testing. While development moves forward in the future we may consider using the ***Mockito*** framework to support more JVM module testing which is not relpy on androidSDK, for example, OCR module.
 
-The figure below summarizes the results of unitests for all the components in the MobileApp:
+The figure below summarizes the results of Android unittests coverage for all the components in the MobileApp:
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/overall_coverage.png">
+
+The figure below summarizes the result of Android unittests coverage for each component in the MobileApp:
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/all-app-summary.png" width="600">
 
-Additionally, we can look at an example of a particular unitest below:
+Additionally, we can look at an example of the unitest report for Mobile App below:
 
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/my-unitest-example.png" width="450">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/TestSummaryAll.png">
 
 ### Testing Environment Setup 
-#### For Unit Testing
+#### For JUnit Testing
 * In the Android Studio project, local unit tests source files need to store at this location module-name/src/test/java/. This directory already exists when a new project was created.
 * Configure dependencies setup within Gradle script build.gradle file
 
@@ -38,7 +41,18 @@ Additionally, we can look at an example of a particular unitest below:
 
 >  `dependencies {`
 > `...`
->     `androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2'`
+>    androidTestImplementation 'androidx.test.espresso:espresso-core:3.1.0-alpha4'
+>    androidTestImplementation 'com.android.support.test.espresso:espresso-contrib:2.2.2'
+> `...`
+> `}`
+
+#### For Generating Unit Test Report and Coverage Report
+* Dependencies setup within Gradle script build.gradle file for Espresso framework.
+> `android {`
+> `...`
+>   `testOptions {`
+>       `unitTests.returnDefaultValues = true`
+>   `}`
 > `...`
 > `}`
 
@@ -51,13 +65,13 @@ Additionally, we can look at an example of a particular unitest below:
 
 >     `@Test`
 >     `public void user_signup() throws InterruptedException {`
->         `onView(withId(R.id.userName)).perform(typeText("tliu"));`
->         `onView(withId(R.id.password)).perform(typeText("tlkwonca"));`
+>         `onView(withId(R.id.userName)).perform(typeText("testpatient1"));`
+>         `onView(withId(R.id.password)).perform(typeText("genericpassword"));`
 >         `onView(withId(R.id.sign_in_button)).perform(click());`
 >     `}`
 > `}`
 
-In this example, the test function ***user_signup*** is setting username and password to editview on signup activity, and then perform click action on sig_in_button of signupactivity. By doing these actions, the function operates signup activity automatically on an android emulator or android phone. The developer could check network transaction data to make sure the mobile app is interactive with the server correctly. 
+In this example, the test function ***user_signup*** is setting username and password to editview on signup activity, and then perform click action on sig_in_button of signupactivity. By doing these actions, the function operates signup activity automatically on an android emulator or android phone. The result of signup activity function will be shown on message box on android device. The developer also could check network transaction data to make sure the mobile app is interactive with the server correctly. 
 
 # 2 Integration Testing
 
