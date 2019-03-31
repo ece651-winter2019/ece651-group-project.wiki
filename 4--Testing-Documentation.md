@@ -12,6 +12,9 @@ Right now, as we are mainly focused on android based communication, UI, and modu
 The figure below summarizes the results of unitests for all the components in the MobileApp:
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/all-app-summary.png" width="600">
 
+Additionally, we can look at an example of a particular unitest below:
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/my-unitest-example.png" width="600">
+
 ### Testing Environment Setup 
 #### For Unit Testing
 * In the Android Studio project, local unit tests source files need to store at this location module-name/src/test/java/. This directory already exists when a new project was created.
