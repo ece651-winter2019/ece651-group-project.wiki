@@ -7,7 +7,7 @@ The Django Web Framework was used for the development of the Web Application. Dj
 The table and figure below present the summary of the unitests for the 62 components of the Django Web Application. The architecture of a Django Web application is the result of the interaction among multiple sub-applications; therefore, the first column lists the number of components on each Django sub-application. The second column gives an estimate of how much source code is part of each sub-application, and finally the third column summarizes the code coverage for the components on each sub-application. 
 
 In total, **we achieve a code coverage of more than 95%** for most of the components.
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/web-app-unitest-summary.png" width="900">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/web-app-unitest-summary.png" >
 
 
 ## 1.2 Mobile App
@@ -61,11 +61,23 @@ In this example, the test function ***user_signup*** is setting username and pas
 
 # 2 Integration Testing
 
-## 2.1 Web App (Backend) & MySQL Database
+## 2.1 Web App (Backend) & Mobile App
+In this test, we confirm that a patient who has received authentication credentials can login in the mobile app, input a health record, and see his/her previous health records. All communication between the Mobile App and the Web App (backend) is done through the API.
 
-## 2.2 Web App (Backend) & Mobile App
+### Preconditions
+* Patient profile already created in the system by the system admin. Including contact details, username, and password.
+* Patient profile associated with a doctor in the system
+* Patient with the MobiHealth App already installed in a compatible Android device.
 
-## 2.3 Web App (Backend) & Web App (Frontend)
+### Postconditions
+* Multiple health registries were added by the patient into the system, all linked to his/her profile.
+* The registries are stored as persistent data into the database.
+
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/init-test1-summary.png" >
+
+
+
+## 2.2 Web App (Backend) & Web App (Frontend)
 
 # 3 System testing
 
