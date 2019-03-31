@@ -57,9 +57,15 @@ Additionally, we can look at an example of a particular unitest below:
 >     `}`
 > `}`
 
-In this example, the test function ***user_signup*** is setting username and password to editview on signupactivity, and then perform click action on sig_in_button of signupactivity. By doing these actions, the function operates signupactivity automatically on an android emulator or android phone. The developer could check network transaction data to make sure the mobile app is interactive with the server correctly. 
+In this example, the test function ***user_signup*** is setting username and password to editview on signup activity, and then perform click action on sig_in_button of signupactivity. By doing these actions, the function operates signup activity automatically on an android emulator or android phone. The developer could check network transaction data to make sure the mobile app is interactive with the server correctly. 
 
 # 2 Integration Testing
+
+## 2.1 Web App (Backend) & MySQL Database
+
+## 2.2 Web App (Backend) & Mobile App
+
+## 2.3 Web App (Backend) & Web App (Frontend)
 
 # 3 System testing
 
