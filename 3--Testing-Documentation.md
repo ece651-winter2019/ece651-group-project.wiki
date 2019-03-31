@@ -127,10 +127,10 @@ For the system testing, we created dummy data for five doctors who are monitorin
 
 Feature | Business importance | Priority | System tested | Correct functionality
 --| -- | -- | -- | --
-(1) A system admin manages user profiles in the system | **10** | **High**| :heavy_check_mark: | :heavy_check_mark:
+(1) A system admin sees all user profiles in the system | **10** | **High**| :heavy_check_mark: | :heavy_check_mark:
 (2) Doctors access tabular health information of assigned patients | **10** | **High** | :heavy_check_mark: | :heavy_check_mark:
 (3) Patients submit their heart rate and blood pressure into a mobile app | **10** | **High** | :heavy_check_mark: | :heavy_check_mark:
 
-The table below shows the complete list of doctors and patients inserted into the system, the first user in the list is the system admin.
+The table below shows what the system admin can see when retrieving the complete list of doctors and patients inserted into the system, the first user in the list is the system admin.
 
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/all-users-created.png" >
