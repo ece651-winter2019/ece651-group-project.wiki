@@ -19,10 +19,10 @@ The figure below summarizes the results of Android unittests coverage for all th
 
 The figure below summarizes the result of Android unittests coverage for each component in the MobileApp:
 
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/all-app-summary.png" width="600">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/MobileApp/all-app-summary.png" width="600">
 
 Additionally, we can look at an example of the unitest report for Mobile App below:
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/TestSummaryAll.png">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/MobileApp/TestSummaryAll.png">
 
 ### Testing Environment Setup 
 #### For JUnit Testing
